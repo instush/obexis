@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Obexis Bridge",
+  "version": "0.2.0",
+  "description": "Sends the traffic of the Chrome tabs you group in the Obexis macOS app to that app on this computer (127.0.0.1 only). Sleeps when the app is closed.",
+  "minimum_chrome_version": "116",
+  "permissions": ["webRequest", "tabs", "alarms", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Obexis Bridge",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

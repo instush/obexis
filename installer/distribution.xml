@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<installer-gui-script minSpecVersion="2">
+    <title>Obexis</title>
+    <organization>app.obexis</organization>
+    <domains enable_localSystem="true"/>
+    <options customize="never" require-scripts="false" hostArchitectures="arm64,x86_64"/>
+    <allowed-os-versions>
+        <os-version min="14.0"/>
+    </allowed-os-versions>
+    <welcome file="welcome.html" mime-type="text/html"/>
+    <conclusion file="conclusion.html" mime-type="text/html"/>
+    <choices-outline>
+        <line choice="default">
+            <line choice="app.obexis.Obexis"/>
+        </line>
+    </choices-outline>
+    <choice id="default"/>
+    <choice id="app.obexis.Obexis" visible="false">
+        <pkg-ref id="app.obexis.Obexis"/>
+    </choice>
+    <pkg-ref id="app.obexis.Obexis" version="__VERSION__" onConclusion="none">Obexis-component.pkg</pkg-ref>
+</installer-gui-script>

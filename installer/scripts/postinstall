@@ -1,0 +1,9 @@
+#!/bin/sh
+# Open Obexis for the logged-in user. It copies the Chrome extension to
+# ~/Library/Application Support/Obexis and shows the setup steps.
+CONSOLE_USER=$(stat -f%Su /dev/console)
+if [ -n "$CONSOLE_USER" ] && [ "$CONSOLE_USER" != "root" ]; then
+  CONSOLE_UID=$(id -u "$CONSOLE_USER")
+  launchctl asuser "$CONSOLE_UID" sudo -u "$CONSOLE_USER" open -a "$2/Applications/Obexis.app" || true
+fi
+exit 0

@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Obexis Bridge</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon48.png" width="32" height="32" alt="">
+    <div>
+      <h1>Obexis Bridge</h1>
+      <p id="state" class="state">…</p>
+    </div>
+  </header>
+
+  <label class="row">
+    <span class="text">
+      <strong>Active</strong>
+      <small>Off stops it completely: no connecting, no watching, until you turn it back on.</small>
+    </span>
+    <input type="checkbox" id="enabled" role="switch">
+  </label>
+
+  <p class="note">Only tabs you add to a group in Obexis are watched. While the Obexis app is closed, the extension sleeps.</p>
+
+  <script src="popup.js"></script>
+</body>
+</html>
